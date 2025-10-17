@@ -2,12 +2,13 @@ import { Injectable } from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
+import { API_BASE } from '../../../core/config/api.config';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ClienteService {
-  private apiUrl = 'http://localhost:8081/api/clientes';
+  private apiUrl = `${API_BASE}/clientes`;
 
   constructor(private http: HttpClient, private authService: AuthService) { }
 
